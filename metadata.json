@@ -1,0 +1,6 @@
+{
+  "name": "kri.clo - Luxury Fashion Boutique",
+  "description": "An elevated minimalist e-commerce boutique featuring curated collections, product details, interactive shopping bag, seamless checkout, and customer account dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
